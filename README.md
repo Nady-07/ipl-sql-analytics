@@ -1,23 +1,29 @@
-# 🏏 IPL Players Auction: SQL Exploratory Data Analysis
+# IPL Players Auction: SQL Exploratory Data Analysis
+
+![SQL Server](https://img.shields.io/badge/SQL_SERVER-T--SQL-0B0B0B?style=flat-square&labelColor=1D1D1D)
+![Dataset](https://img.shields.io/badge/DATASET-228_PLAYERS-1D1D1D?style=flat-square&labelColor=0B0B0B)
+![Focus](https://img.shields.io/badge/FOCUS-EDA_%26_CTEs-3D3D3D?style=flat-square&labelColor=1D1D1D)
+![License](https://img.shields.io/badge/LICENSE-MIT-3D3D3D?style=flat-square&labelColor=1D1D1D)
+
+[Live Portfolio ↗](https://nady-07.github.io/portfolio/#portfolio) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
 
 An exploratory data analysis of IPL squad and auction data, written in **T-SQL (SQL Server)**. The project loads 228 players across 10 franchises into one table, then answers 10 business-style questions about team spending, player pricing, roles, and nationality.
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
-- [Project Overview](#-project-overview)
-- [Skills Demonstrated](#-skills-demonstrated)
-- [Dataset](#-dataset)
-- [Repository Structure](#-repository-structure)
-- [How to Run](#-how-to-run)
-- [Questions and Key Findings](#-questions-and-key-findings)
-- [Tools](#-tools)
-- [Author](#-author)
+- [Project Overview](#project-overview)
+- [Skills Demonstrated](#skills-demonstrated)
+- [Dataset](#dataset)
+- [Repository Structure](#repository-structure)
+- [How to Run](#how-to-run)
+- [Questions and Key Findings](#questions-and-key-findings)
+- [Tools](#tools)
 
 ---
 
-## 🎯 Project Overview
+## Project Overview
 
 IPL franchises spend a fixed budget every season on a mix of retained players, auction buys, and Right to Match (RTM) picks. This project treats that squad data like a business dataset and asks:
 
@@ -28,7 +34,7 @@ IPL franchises spend a fixed budget every season on a mix of retained players, a
 
 ---
 
-## 🛠 Skills Demonstrated
+## Skills Demonstrated
 
 | Area | What is used |
 |---|---|
@@ -42,7 +48,7 @@ IPL franchises spend a fixed budget every season on a mix of retained players, a
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 A single table, `IPLPlayers`, with **228 rows** covering **10 teams**.
 
@@ -59,7 +65,7 @@ A single table, `IPLPlayers`, with **228 rows** covering **10 teams**.
 
 ---
 
-## 🗂 Repository Structure
+## Repository Structure
 
 ```
 .
@@ -70,7 +76,7 @@ A single table, `IPLPlayers`, with **228 rows** covering **10 teams**.
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Open **SQL Server Management Studio (SSMS)** or **Azure Data Studio** and connect to a SQL Server instance.
 2. Run `IPL_InsertData.sql` to create the database and load the data.
@@ -80,7 +86,7 @@ A single table, `IPLPlayers`, with **228 rows** covering **10 teams**.
 
 ---
 
-## 📊 Questions and Key Findings
+## Questions and Key Findings
 
 | # | Question | Technique | Finding |
 |---|---|---|---|
@@ -97,7 +103,7 @@ A single table, `IPLPlayers`, with **228 rows** covering **10 teams**.
 
 ---
 
-## 🧰 Tools
+## Tools
 
 - Microsoft SQL Server (T-SQL)
 - SQL Server Management Studio or Azure Data Studio
@@ -105,9 +111,11 @@ A single table, `IPLPlayers`, with **228 rows** covering **10 teams**.
 
 ---
 
-## 👤 Author
+## License
 
-**Mohamed Al Nady**
-Data Analyst · SQL · Power BI · DAX · Python
+Licensed under the [MIT License](./LICENSE).
 
-📍 Cairo, Egypt
+---
+
+**Mohamed Al Nady** — *Data & Business Intelligence Analyst*  
+[Live Portfolio ↗](https://nady-07.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
